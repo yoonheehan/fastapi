@@ -1,0 +1,13 @@
+[project]
+name = "authfastapi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "bcrypt>=5.0.0",
+    "fastapi[standard]>=0.120.2",
+    "httpie>=3.2.4",
+    "python-jose[cryptography]>=3.5.0",
+    "python-multipart>=0.0.20",
+]
